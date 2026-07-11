@@ -9,7 +9,7 @@ vint adj[MAXN];
 vector<bool> visited(MAXN,false);
 int dist[MAXN];
 
-void bfs(int node){
+void dijkstra(int node){
     queue<int> q;
     q.push(node);
     // dist[node]=0;
@@ -46,7 +46,7 @@ int main(){
     int islands=0;
     for(int i=0;i<n;i++){
         if(!visited[i]){
-            bfs(i);
+            dijkstra(i);
             islands++;
         }
             

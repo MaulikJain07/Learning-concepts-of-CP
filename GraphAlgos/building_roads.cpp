@@ -9,7 +9,7 @@ const int MAXN = 100005;
 vector<int> adj[MAXN];
 vbool visited(MAXN,false);
 
-void bfs(int node){
+void dijkstra(int node){
     queue<int> q;
     q.push(node);
     visited[node] = true;
@@ -48,7 +48,7 @@ int main(){
         if(!visited[i]){
             disj_nodes.push_back(i);
             islands++;
-            bfs(i);
+            dijkstra(i);
         }
     }
     cout<<islands-1<<"\n";

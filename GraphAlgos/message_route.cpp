@@ -8,7 +8,7 @@ typedef vector<bool> vbool;
 const int MAXN = 100005;
 vector<int> adj[MAXN],comp(MAXN,0),parent(MAXN,0);
 
-void bfs(int n=1){
+void dijkstra(int n=1){
     queue<int> q;
     comp[n]=1;
     q.push(n);
@@ -41,7 +41,7 @@ int main(){
         adj[b].push_back(a);
     }
 
-    bfs();
+    dijkstra();
     int c = comp[n];
     if(c==0) cout<<"IMPOSSIBLE"<<"\n";
     else{
