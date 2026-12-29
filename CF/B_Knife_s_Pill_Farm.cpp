@@ -30,7 +30,7 @@ void solve(){
                 end_sum += (new_element - *it);
                 end_val.insert(new_element);
                 end_val.erase(it);
-        }
+            }
         }
         
         m_element = a[i];
